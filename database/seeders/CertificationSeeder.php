@@ -1,0 +1,20 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+
+class CertificationSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        \App\Models\Certification::firstOrCreate(
+            ['name' => 'LFCA'],
+            ['description' => 'Linux Foundation Certified IT Associate']
+        );
+    }
+}
